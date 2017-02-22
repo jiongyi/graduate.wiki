@@ -1,5 +1,3 @@
-The goal of this derivation is to obtain an expression for the concentration of free-barbed ends and actin-bound WH<sub>2</sub> domains.
-
 <!DOCTYPE html>
 <html>
 <head>
