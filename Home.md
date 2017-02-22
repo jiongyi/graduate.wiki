@@ -1,1 +1,1 @@
-Welcome to the code wiki!
+This is the wiki homepage to my code repository. I'm not entirely sure what the purpose of this Wiki is going to be, but I'll start with an index and description to the code that I'm maintaining.
